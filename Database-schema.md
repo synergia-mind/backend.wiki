@@ -1,1 +1,0 @@
-There are 2 tables. One for chats and one for messages. Each user can have multiple plans. 
